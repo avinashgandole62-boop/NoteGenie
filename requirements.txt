@@ -1,15 +1,11 @@
-langchain
-langchain-core
-langchain-community
+streamlit
 langchain-groq
+langchain-huggingface
 langchain-chroma
 langchain-text-splitters
-langchain-huggingface
 langgraph
 chromadb
 pypdf
 tavily-python
-streamlit
 python-dotenv
-tiktoken
 sentence-transformers
